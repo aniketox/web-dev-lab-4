@@ -22,3 +22,5 @@ This is a simple JavaScript quiz game that runs in the browser console.
 3. Open the Console tab.
 4. Paste the code from quiz.js.
 5. Press Enter and start the quiz.
+# web-dev-lab-4
+Web Development lab Assignment 4
